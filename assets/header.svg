@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">zozoich · Разработчик 1С</title>
+  <desc id="desc">Автоматизация мебельного производства. Справа показаны три слоя мебельного фасада в разрезе.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0d1b2b"/><stop offset="1" stop-color="#153348"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#8bbecb" opacity=".23"/>
+    </pattern>
+    <pattern id="grain" width="168" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 5C52 5 64 19 109 11S146 5 168 5M0 15C60 15 63 31 123 19Q147 15 168 15M0 30Q25 30 55 35T120 34T168 30" fill="none" stroke="#a75b28" stroke-width="2" opacity=".45"/>
+    </pattern>
+    <g id="panel" stroke-linejoin="round" stroke-width="2">
+      <path d="M804 99 952 162 1114 93 966 30Z" fill="currentColor"/>
+      <path d="M804 99V111L952 174V162Z" fill="currentColor" opacity=".53"/>
+      <path d="M952 162V174L1114 105V93Z" fill="currentColor" opacity=".77"/>
+    </g>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect x="720" y="12" width="458" height="296" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M60 57h35" stroke="#ffc170" stroke-width="6"/>
+    <text x="110" y="66" font-size="26" font-weight="bold" letter-spacing="4" fill="#ffc170">ZOZOICH</text>
+    <text x="56" y="155" font-size="74" font-weight="bold" fill="#f3f8fc">Разработчик 1С</text>
+    <text x="60" y="209" font-size="32" fill="#c6dce7">Автоматизация мебельного производства</text>
+    <text x="60" y="271" font-size="25" letter-spacing="1" fill="#78dfcf">УНФ 3.0   /   BSL   /   СКД   /   HTTP API</text>
+  </g>
+  <g stroke="#86d8d6" fill="none" stroke-dasharray="5 6" opacity=".75">
+    <path d="M804 82V233M1114 74V233M952 151V304M966 14V147"/>
+  </g>
+  <use href="#panel" y="116" color="#459994"/>
+  <use href="#panel" y="58" color="#83ded2"/>
+  <use href="#panel" color="#ffc170"/>
+  <rect width="162" height="148" transform="matrix(1 -.425926 1 .425676 804 99)" fill="url(#grain)"/>
+  <path d="M788 79 948 11M784 71l8 16M944 3l8 16" stroke="#8bd3d9" stroke-width="2" fill="none"/>
+</svg>
