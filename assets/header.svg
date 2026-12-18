@@ -1,37 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">zozoich · Разработчик 1С</title>
-  <desc id="desc">Автоматизация мебельного производства. Справа показаны три слоя мебельного фасада в разрезе.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="title">
+  <title id="title">Константин · zozoich — 1С, веб-приложения и интеграции</title>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".3">
-      <stop stop-color="#0d1b2b"/><stop offset="1" stop-color="#153348"/>
+    <linearGradient id="navy" x2="1" y2=".35">
+      <stop stop-color="#0e1c2d"/><stop offset="1" stop-color="#18384c"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#8bbecb" opacity=".23"/>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#85baca" opacity=".4"/>
     </pattern>
-    <pattern id="grain" width="168" height="42" patternUnits="userSpaceOnUse">
-      <path d="M0 5C52 5 64 19 109 11S146 5 168 5M0 15C60 15 63 31 123 19Q147 15 168 15M0 30Q25 30 55 35T120 34T168 30" fill="none" stroke="#a75b28" stroke-width="2" opacity=".45"/>
-    </pattern>
-    <g id="panel" stroke-linejoin="round" stroke-width="2">
-      <path d="M804 99 952 162 1114 93 966 30Z" fill="currentColor"/>
-      <path d="M804 99V111L952 174V162Z" fill="currentColor" opacity=".53"/>
-      <path d="M952 162V174L1114 105V93Z" fill="currentColor" opacity=".77"/>
-    </g>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect x="720" y="12" width="458" height="296" fill="url(#grid)"/>
+  <rect width="1200" height="232" rx="20" fill="url(#navy)"/>
+  <rect x="742" y="12" width="444" height="210" fill="url(#grid)"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <path d="M60 57h35" stroke="#ffc170" stroke-width="6"/>
-    <text x="110" y="66" font-size="26" font-weight="bold" letter-spacing="4" fill="#ffc170">ZOZOICH</text>
-    <text x="56" y="155" font-size="74" font-weight="bold" fill="#f3f8fc">Разработчик 1С</text>
-    <text x="60" y="209" font-size="32" fill="#c6dce7">Автоматизация мебельного производства</text>
-    <text x="60" y="271" font-size="25" letter-spacing="1" fill="#78dfcf">УНФ 3.0   /   BSL   /   СКД   /   HTTP API</text>
+    <text x="49" y="57" font-size="24" font-weight="bold" letter-spacing="4" fill="#ffc47b">ZOZOICH</text>
+    <text x="45" y="133" font-size="67" font-weight="bold" fill="#f3f8fc">Константин</text>
+    <text x="48" y="189" font-size="36" fill="#93e6d9">1С · Веб-приложения · Интеграции</text>
   </g>
-  <g stroke="#86d8d6" fill="none" stroke-dasharray="5 6" opacity=".75">
-    <path d="M804 82V233M1114 74V233M952 151V304M966 14V147"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="852" y="41" width="224" height="142" rx="13" fill="#112639" stroke="#90c4d2" stroke-width="3"/>
+    <path d="M853 73H1074" stroke="#57778e" stroke-width="2"/>
+    <g fill="#83ded2"><circle cx="872" cy="57" r="4"/><circle cx="886" cy="57" r="4"/><circle cx="900" cy="57" r="4"/></g>
+    <path d="M946 103L924 123 946 143M992 103L1014 123 992 143M976 98L961 149" fill="none" stroke="#ffd096" stroke-width="7"/>
+    <path d="M757 158L820 130 883 158 820 187Z" fill="#398a89"/>
+    <path d="M757 138L820 110 883 138 820 167Z" fill="#79d9cc"/>
+    <path d="M757 118L820 90 883 118 820 147Z" fill="#ffc47b"/>
+    <path d="M1050 126Q1050 113 1063 113H1140Q1153 113 1153 126V166Q1153 179 1140 179H1103L1081 197V179H1063Q1050 179 1050 166Z" fill="#86e4d7"/>
+    <path d="M1072 138H1130M1072 154H1112" stroke="#19384c" stroke-width="6"/>
   </g>
-  <use href="#panel" y="116" color="#459994"/>
-  <use href="#panel" y="58" color="#83ded2"/>
-  <use href="#panel" color="#ffc170"/>
-  <rect width="162" height="148" transform="matrix(1 -.425926 1 .425676 804 99)" fill="url(#grain)"/>
-  <path d="M788 79 948 11M784 71l8 16M944 3l8 16" stroke="#8bd3d9" stroke-width="2" fill="none"/>
 </svg>
